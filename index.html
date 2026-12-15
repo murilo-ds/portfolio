@@ -193,6 +193,14 @@ section{padding:52px 0 8px}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pill{padding:9px 14px;border-radius:999px;background:var(--surface2);font-weight:700;font-size:.9rem;color:var(--ink2)}
 .pill strong{color:var(--ink)}
+.award{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:center}
+.award h3{font-family:"Sora",sans-serif;font-size:1.25rem;line-height:1.25;margin:8px 0}
+.award p{color:var(--ink2);margin:0 0 10px}
+.award-meta{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--muted)}
+.award figure{margin:0}
+.award img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+.award figcaption{color:var(--muted);font-size:.86rem;margin-top:8px}
+@media(max-width:860px){.award{grid-template-columns:1fr}}
 
 .sinapsando{background:#1C2B2E;color:#EDF2F1;border-radius:22px;padding:28px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;border:1px solid #1C2B2E}
 @media(max-width:860px){.sinapsando{grid-template-columns:1fr}}
@@ -424,6 +432,26 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 36px;colo
           <div class="tags"><span class="tag" data-i18n="tag_cyber">Cibersegurança</span></div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section id="premios">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker" data-i18n="awards_kicker">Reconhecimento</div>
+        <h2 data-i18n="awards_h2">Prêmios e reconhecimentos</h2>
+      </div>
+      <article class="card award">
+        <div>
+          <span class="badge" data-i18n="award_badge">Marinha do Brasil, 2024</span>
+          <h3 data-i18n="award_title">Operação Cisne Branco, 3º lugar estadual em redação</h3>
+          <p data-i18n="award_text">Premiação estadual no Concurso de Redação da Operação Cisne Branco, da Marinha do Brasil. O diploma foi emitido em João Pessoa, em 12 de dezembro de 2024.</p>
+        </div>
+        <figure>
+          <a href="assets/diploma-cisne-branco.svg" target="_blank" rel="noopener noreferrer" aria-label="Abrir o diploma da Operação Cisne Branco em tamanho cheio, em nova guia" data-i18n-aria="award_img_link"><img src="assets/diploma-cisne-branco.svg" alt="Diploma da Marinha do Brasil pelo 3º lugar estadual no Concurso de Redação da Operação Cisne Branco, emitido em João Pessoa em 12 de dezembro de 2024" data-i18n-alt="award_img_alt" width="1200" height="844" loading="lazy"></a>
+          <figcaption data-i18n="award_caption">Diploma da Operação Cisne Branco.</figcaption>
+        </figure>
+      </article>
     </div>
   </section>
 
@@ -869,6 +897,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 36px;colo
     sk1_t:"Languages",sk2_t:"Data",sk3_t:"Statistics and Machine Learning",sk4_t:"Tools and Platforms",sk5_t:"Visualization and Communication",sk6_t:"Support, Operations and Languages",
     pill_sql:"SQL, basic level",pill_eda:"Exploratory analysis",pill_pre:"Preprocessing",pill_reldb:"Relational databases",pill_prob:"Probability and Statistics",pill_model:"Statistical Modeling",pill_spec:"Mel and CQT spectrograms",pill_nlp:"NLP, NLTK and spaCy",pill_git:"Git and GitHub",pill_os:"Windows and Linux",pill_viz:"Data visualization",pill_doc:"Documentation",pill_video:"Video editing",pill_hw:"Hardware support",pill_sw:"Software support",pill_pt:"Portuguese, native",pill_en:"English, basic level",
     tag_eda:"Exploratory Analysis",tag_db:"Databases",tag_stats:"Probability and Statistics",tag_viz:"Data Visualization",tag_tourism:"Tourism",tag_service:"Customer service",tag_routes:"Itineraries",tag_ds:"Data Science",tag_cyber:"Cybersecurity",tag_research:"Research",tag_forensic:"Forensic audio",tag_content:"Technical content",tag_voice:"Voice deepfake",tag_audio:"Audio",tag_audio2:"Audio",tag_pilot:"Pilot",tag_camara:"Chamber of Deputies API",tag_discourse:"Discourse analysis",tag_nlp:"NLP",tag_nlp2:"NLP",tag_group:"Group work",tag_group2:"Group work",tag_linked:"Linked list",tag_pointers:"Pointers",tag_regression:"Linear regression",tag_viz2:"Visualization",tag_maps:"Maps",tag_docresearch:"Documentary research",tag_analysis:"Analysis",tag_writing:"Academic writing",tag_reference:"Reference document",
+    awards_kicker:"Recognition",awards_h2:"Awards and recognition",award_badge:"Brazilian Navy, 2024",award_title:"Operação Cisne Branco, 3rd place statewide in essay writing",award_text:"Statewide award in the Operação Cisne Branco Essay Contest, run by the Brazilian Navy. The diploma was issued in João Pessoa on December 12, 2024.",award_img_alt:"Brazilian Navy diploma for 3rd place statewide in the Operação Cisne Branco Essay Contest, issued in João Pessoa on December 12, 2024",award_caption:"Operação Cisne Branco diploma.",award_img_link:"Open the Operação Cisne Branco diploma at full size, in a new tab",
     brand_kicker:"Digital brand",brand_h3:"Sinapsando, Data Science and AI content on social media",
     brand_p1:"Sinapsando is my digital content brand. <strong style=\"color:#fff\">A synapse is the connection between neurons. The gerund in Sinapsando is the part that never stops.</strong> I publish projects, analyses, visualizations and records from my courses and research, in direct, technical writing.",
     brand_p2:"<strong style=\"color:#fff\">Questions I use in the texts:</strong> where this tends to mislead, what each choice costs, and what it does not prove.",
@@ -945,6 +974,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 36px;colo
     sk1_t:"Lenguajes",sk2_t:"Datos",sk3_t:"Estadística y Machine Learning",sk4_t:"Herramientas y Plataformas",sk5_t:"Visualización y Comunicación",sk6_t:"Soporte, Operación e Idiomas",
     pill_sql:"SQL, nivel básico",pill_eda:"Análisis exploratorio",pill_pre:"Preprocesamiento",pill_reldb:"Bases de datos relacionales",pill_prob:"Probabilidad y Estadística",pill_model:"Modelado Estadístico",pill_spec:"Espectrogramas Mel y CQT",pill_nlp:"PLN, NLTK y spaCy",pill_git:"Git y GitHub",pill_os:"Windows y Linux",pill_viz:"Visualización de datos",pill_doc:"Documentación",pill_video:"Edición de video",pill_hw:"Soporte de hardware",pill_sw:"Soporte de software",pill_pt:"Portugués, nativo",pill_en:"Inglés, nivel básico",
     tag_eda:"Análisis Exploratorio",tag_db:"Bases de Datos",tag_stats:"Probabilidad y Estadística",tag_viz:"Visualización de Datos",tag_tourism:"Turismo",tag_service:"Atención",tag_routes:"Itinerarios",tag_ds:"Ciencia de Datos",tag_cyber:"Ciberseguridad",tag_research:"Investigación",tag_forensic:"Audio forense",tag_content:"Contenido técnico",tag_voice:"Deepfake de voz",tag_audio:"Audio",tag_audio2:"Audio",tag_pilot:"Piloto",tag_camara:"API Cámara de Diputados",tag_discourse:"Análisis del discurso",tag_nlp:"PLN",tag_nlp2:"PLN",tag_group:"Trabajo en grupo",tag_group2:"Trabajo en grupo",tag_linked:"Lista enlazada",tag_pointers:"Punteros",tag_regression:"Regresión lineal",tag_viz2:"Visualización",tag_maps:"Mapas",tag_docresearch:"Investigación documental",tag_analysis:"Análisis",tag_writing:"Escritura académica",tag_reference:"Documento de referencia",
+    awards_kicker:"Reconocimiento",awards_h2:"Premios y reconocimientos",award_badge:"Marina de Brasil, 2024",award_title:"Operação Cisne Branco, 3.er lugar estatal en redacción",award_text:"Premiación estatal en el Concurso de Redacción de la Operação Cisne Branco, de la Marina de Brasil. El diploma fue emitido en João Pessoa, el 12 de diciembre de 2024.",award_img_alt:"Diploma de la Marina de Brasil por el 3.er lugar estatal en el Concurso de Redacción de la Operação Cisne Branco, emitido en João Pessoa el 12 de diciembre de 2024",award_caption:"Diploma de la Operação Cisne Branco.",award_img_link:"Abrir el diploma de la Operação Cisne Branco en tamaño completo, en una pestaña nueva",
     brand_kicker:"Marca digital",brand_h3:"Sinapsando, contenido en Ciencia de Datos e IA en redes sociales",
     brand_p1:"Sinapsando es mi marca digital de contenido. <strong style=\"color:#fff\">La sinapsis es la conexión entre neuronas. El gerundio en Sinapsando es la parte que no se detiene.</strong> Publico proyectos, análisis, visualizaciones y registros de las asignaturas y de la investigación, con texto directo y técnico.",
     brand_p2:"<strong style=\"color:#fff\">Preguntas que uso en los textos:</strong> dónde suele engañar esto, cuál es el costo de cada elección y qué no prueba.",
